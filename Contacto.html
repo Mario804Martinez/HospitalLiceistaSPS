@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacte con el Hospital Liceísta SPS - Información de contacto, formulario de consultas y ubicación.">
+    <title>Contacto - Hospital Liceísta SPS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Css/styles.css">
+    <script src="JS/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <p class="tagline">Estamos aquí para atenderle</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="ServiciosMedicos.html">Servicios médicos</a>
+        <a href="NuestrosMedicos.html">Nuestros médicos</a>
+        <a href="ParaPacientes.html">Para pacientes</a>
+        <a href="SistemaDeGestiones.html">Sistema de gestiones</a>
+        <a href="Informacion.html">Información</a>
+        <a href="Contacto.html">Contacto</a>
+    </nav>
+
+    <main>
+        <section class="welcome-section">
+            <h2>Contáctenos</h2>
+            <p class="lead">Estamos comprometidos con brindarle la mejor atención. Si tiene alguna pregunta, comentario o necesita programar una cita, no dude en contactarnos.</p>
+        </section>
+        
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Dirección</h4>
+                            <p>Avenida Principal #123, San Pedro Sula, Honduras</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Teléfonos</h4>
+                            <p>Recepción: +504 2233-4455</p>
+                            <p>Emergencias: +504 2233-4466</p>
+                            <p>Citas: +504 2233-4477</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Correo Electrónico</h4>
+                            <p><a href="mailto:info@hospitalliceista.com">info@hospitalliceista.com</a></p>
+                            <p><a href="mailto:citas@hospitalliceista.com">citas@hospitalliceista.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Horario de Atención</h4>
+                            <ul class="schedule-list">
+                                <li><span>Consulta externa:</span> Lunes a viernes de 7:00 AM a 7:00 PM, sábados de 8:00 AM a 1:00 PM</li>
+                                <li><span>Emergencias:</span> 24 horas, todos los días</li>
+                                <li><span>Laboratorio:</span> Lunes a sábado de 6:00 AM a 6:00 PM</li>
+                                <li><span>Farmacia:</span> 24 horas, todos los días</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Redes Sociales</h4>
+                            <div class="social-links">
+                                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Envíenos un Mensaje</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo electrónico <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto <span class="required">*</span></label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="department">Departamento</label>
+                            <select id="department" name="department">
+                                <option value="general">Información general</option>
+                                <option value="appointments">Citas médicas</option>
+                                <option value="billing">Facturación y pagos</option>
+                                <option value="complaints">Quejas y sugerencias</option>
+                                <option value="hr">Recursos humanos</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">Acepto la <a href="#">política de privacidad</a> <span class="required">*</span></label>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn">Enviar mensaje</button>
+                            <button type="reset" class="btn btn-outline">Limpiar formulario</button>
+                        </div>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <section class="map-section">
+            <h3>Nuestra Ubicación</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123019.60394568852!2d-88.0701307!3d15.5050394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f665a8f8a7d1c3b%3A0x8d7b94b8e0a5c91a!2sSan%20Pedro%20Sula%2C%20Honduras!5e0!3m2!1ses!2s!4v1652345678901!5m2!1ses!2s" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        
+        <section class="faq-section">
+            <h3>Preguntas Frecuentes</h3>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> ¿Cómo puedo programar una cita médica?</h4>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Puede programar una cita médica de varias formas:</p>
+                        <ul>
+                            <li>Llamando a nuestro centro de citas al +504 2233-4477</li>
+                            <li>Enviando un correo electrónico a citas@hospitalliceista.com</li>
+                            <li>Visitando nuestra recepción en horario de atención</li>
+                            <li>A través de nuestra plataforma en línea (requiere registro)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> ¿Cuáles son los horarios de visita para pacientes hospitalizados?</h4>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los horarios de visita para pacientes hospitalizados son:</p>
+                        <ul>
+                            <li>Mañana: 10:00 AM a 12:00 PM</li>
+                            <li>Tarde: 3:00 PM a 7:00 PM</li>
+                        </ul>
+                        <p>Cada paciente puede recibir hasta dos visitantes simultáneamente. En casos especiales, consulte con el personal de enfermería.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> ¿Trabajan con seguros médicos?</h4>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, trabajamos con las principales aseguradoras médicas del país. Para verificar si su seguro tiene cobertura en nuestro hospital, por favor contacte a nuestro departamento de admisiones al +504 2233-4488 o envíe un correo a seguros@hospitalliceista.com.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Hospital Liceísta SPS</h3>
+                <p>Centro médico de excelencia comprometido con la salud y el bienestar de nuestra comunidad.</p>
+                <p><i class="fas fa-map-marker-alt"></i> Avenida Principal #123, San Pedro Sula, Honduras</p>
+                <p><i class="fas fa-phone"></i> +504 2233-4455</p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:info@hospitalliceista.com">info@hospitalliceista.com</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="ServiciosMedicos.html">Servicios médicos</a></li>
+                    <li><a href="NuestrosMedicos.html">Nuestros médicos</a></li>
+                    <li><a href="ParaPacientes.html">Para pacientes</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="ServiciosMedicos.html">Consulta externa</a></li>
+                    <li><a href="ServiciosMedicos.html">Emergencias</a></li>
+                    <li><a href="ServiciosMedicos.html">Laboratorio clínico</a></li>
+                    <li><a href="ServiciosMedicos.html">Imágenes diagnósticas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <p>Suscríbete a nuestro boletín informativo</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Hospital Liceísta SPS. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <a href="#" class="scroll-to-top" onclick="scrollToTop(); return false;">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</body>
+</html>
